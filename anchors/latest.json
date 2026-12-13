@@ -1,7 +1,7 @@
 {
   "manifest_version": 1,
-  "generated_at": "2026-12-12T02:02:09.057Z",
-  "merkle_root": "2ef993fad90c922089e13f07ac60f0786e208f35bad1d186f572c15846bca31e",
+  "generated_at": "2026-12-13T02:02:08.881Z",
+  "merkle_root": "81380c9ffdaf22a80765865d64231544d836061d6138fbcef569d79c843e7585",
   "entries": [
     {
       "subject": "22592150e537c95bb52c84462e07f0048c9887455698d727651322011510ffeb",
@@ -19,9 +19,9 @@
     },
     {
       "subject": "6f565dcbfc6262db00ce2eb698ef48105b77da556e49b38a0290bf44cfabdad3",
-      "head_hash": "4c113b641f1c9ca8ec92aadd6110a72cb8315bee472a3606590ed91d8a5be34f",
-      "head_seq": 143,
-      "event_count": 143,
+      "head_hash": "e85341292edbbd2541260404a41cb05a1931bf726e024a670b8cf09754a01809",
+      "head_seq": 144,
+      "event_count": 144,
       "slug": "proofroom-chain-anchors"
     },
     {
@@ -74,16 +74,16 @@
     },
     {
       "subject": "deb5126a3313af51b9c595343a781df9e91f70cadfcfc8996ad0fb958e640a1d",
-      "head_hash": "b8d0de9d63cf12852546d1d64fb7c7ef16670b15f6469897676864bdcc7428af",
-      "head_seq": 18520,
-      "event_count": 18520,
+      "head_hash": "b73863aa91f2339833ee1a042fb32592549da25f4a998ec3b1fd476da320dfaf",
+      "head_seq": 18569,
+      "event_count": 18569,
       "slug": "proofroom-ops"
     },
     {
       "subject": "e9f3d9a4449195d49f8b3f8093e39582349401fc6bf174f5b66c41d7eb6ad236",
-      "head_hash": "96ac80d6d576d466f2ab2862983d25c1dae85fe7ac6e90b79b28e01bec5ffa96",
-      "head_seq": 326,
-      "event_count": 326,
+      "head_hash": "b075bf7b7a237a3dd08176def3bb4553bfc77f5d7bc15467846ce0dfa57edc89",
+      "head_seq": 327,
+      "event_count": 327,
       "slug": "proofroom-finance"
     },
     {
