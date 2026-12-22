@@ -1,0 +1,96 @@
+{
+  "manifest_version": 1,
+  "generated_at": "2026-12-22T02:02:09.690Z",
+  "merkle_root": "bc0ad2ebc78c02d9645c8bcb87576c8f2ae976a75145a7bc5b702e8e2e963d01",
+  "entries": [
+    {
+      "subject": "22592150e537c95bb52c84462e07f0048c9887455698d727651322011510ffeb",
+      "head_hash": "9c36602e78e7686f19c8e46135cf859c5c809f56afda71e326bf18eb201bd7b1",
+      "head_seq": 2,
+      "event_count": 2,
+      "slug": "prf-44be3a3138d3"
+    },
+    {
+      "subject": "5412dec723d4f55c89d0c8bd79f1b06b124917a5cc2547ec6033ff977c4468e5",
+      "head_hash": "a2bf0691e5b176cf7f3fa442aaee2d48a4edf8c3af46a74230ba2a12558a2f36",
+      "head_seq": 17,
+      "event_count": 17,
+      "slug": "proofroom-product"
+    },
+    {
+      "subject": "6f565dcbfc6262db00ce2eb698ef48105b77da556e49b38a0290bf44cfabdad3",
+      "head_hash": "f4e7aad2e982db2c27ac4a6004babe6296092eb26cca128fe9a92dc490903825",
+      "head_seq": 153,
+      "event_count": 153,
+      "slug": "proofroom-chain-anchors"
+    },
+    {
+      "subject": "7ad2ac3d08d5408bfdb51d508b223f85edcb21b7f5a2be3aaf707ed09f126a83",
+      "head_hash": "2b78f76760ed62038b2445f48fcb2f4560f98e6674c610f630906e8a14189cda",
+      "head_seq": 12,
+      "event_count": 12
+    },
+    {
+      "subject": "96e534dacd1f9381fbbe2fa1fda9e48b5ab504d63ef9e3d2335aa4b13c82f968",
+      "head_hash": "d3498d501e3166ad9315716e7ca77ca120457b0fda481471176a77f4568e0d73",
+      "head_seq": 58,
+      "event_count": 58,
+      "slug": "proofroom-support"
+    },
+    {
+      "subject": "a92176a317452fbfc6834829bfc732be15f098b884da8f0a3fbe4587b20c0f59",
+      "head_hash": "c3e4cdc67a43e0fd1288560c11c7439086a61c546e6c21a7fd931d97f2b82964",
+      "head_seq": 8,
+      "event_count": 8,
+      "slug": "prf-c81f4556a6c3"
+    },
+    {
+      "subject": "aa70f00defdedc60f6a783bf33c36d8875cbeb0d9cfd78011b8be03ddd357d3a",
+      "head_hash": "6b1ca5ebbc6227bb0445477efd834617fad1a143cd89fd9584e59901536b8e9e",
+      "head_seq": 1,
+      "event_count": 1,
+      "slug": "break-the-chain-staging"
+    },
+    {
+      "subject": "b61b61805bbb5a13328ad35eff65f508c3a852eedd1f6bfc41c62154345b469f",
+      "head_hash": "681069a01ddf53ad8cdabf419ec1772ceb44b32d5d98a8d7c8b8a846fe383065",
+      "head_seq": 2,
+      "event_count": 2,
+      "slug": "prf-b6b3b91ec924"
+    },
+    {
+      "subject": "bcc9e9115dfc26b175d89adb93482ab5ca27904c560e12304021f7fbe3742085",
+      "head_hash": "5ad4b94246fcec9e1c5a30d71eb9e96958b666c6150f5511cc4e22e8939957c1",
+      "head_seq": 83,
+      "event_count": 83,
+      "slug": "proofroom-security"
+    },
+    {
+      "subject": "c58ecdf21cacb1be9c7a4ef9940c24ee9c525d92d06e29f711173f3f17139ed4",
+      "head_hash": "a4017d889356f567e6b311f4b0982fdd55261c64f9198b8749012b021913cc5e",
+      "head_seq": 152,
+      "event_count": 152,
+      "slug": "proofroom-growth"
+    },
+    {
+      "subject": "deb5126a3313af51b9c595343a781df9e91f70cadfcfc8996ad0fb958e640a1d",
+      "head_hash": "0b842ad7d2f42b7ffdbee5a29a94d12f3d4e5ea034d21204cbba072c6d28c830",
+      "head_seq": 19010,
+      "event_count": 19010,
+      "slug": "proofroom-ops"
+    },
+    {
+      "subject": "e9f3d9a4449195d49f8b3f8093e39582349401fc6bf174f5b66c41d7eb6ad236",
+      "head_hash": "2ff742a95eb76b5c0e992f3fe0b5d5141f9b6291f77a2738429a874352e2c0b3",
+      "head_seq": 336,
+      "event_count": 336,
+      "slug": "proofroom-finance"
+    },
+    {
+      "subject": "ff0ba72eaae5d4f815d8b1166d68972291de78c73cff498eb27cb37540c8b19a",
+      "head_hash": "10e3231aecf63fff8ab0af8f06b94baca5e3ef6052b481ecdf69e746cdbbda98",
+      "head_seq": 1,
+      "event_count": 1
+    }
+  ]
+}
