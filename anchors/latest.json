@@ -1,7 +1,7 @@
 {
   "manifest_version": 1,
-  "generated_at": "2027-01-01T02:02:10.092Z",
-  "merkle_root": "51153058847889922b8dcbf7b1bf8c01b1ef34b19770ae0273766348df421f1d",
+  "generated_at": "2027-01-02T02:02:09.991Z",
+  "merkle_root": "b0d6f42f79b267f123a67d42bc58d8a7e4d6d71a3f832862444f6ca4ae7203ca",
   "entries": [
     {
       "subject": "22592150e537c95bb52c84462e07f0048c9887455698d727651322011510ffeb",
@@ -19,9 +19,9 @@
     },
     {
       "subject": "6f565dcbfc6262db00ce2eb698ef48105b77da556e49b38a0290bf44cfabdad3",
-      "head_hash": "52b85206885306c2c1312ece43731164ebbad2e8d89d4f653cec495740c09773",
-      "head_seq": 163,
-      "event_count": 163,
+      "head_hash": "e5aa823ac0aec3318c8249ec46f6f977bdd68e79eb203bb0f9adda8b954a8a86",
+      "head_seq": 164,
+      "event_count": 164,
       "slug": "proofroom-chain-anchors"
     },
     {
@@ -67,23 +67,23 @@
     },
     {
       "subject": "c58ecdf21cacb1be9c7a4ef9940c24ee9c525d92d06e29f711173f3f17139ed4",
-      "head_hash": "9beeab870a9610d4fae59ea47b49b1bfbe734a8f10e5ed81019ecfc2afeb9bb4",
-      "head_seq": 153,
-      "event_count": 153,
+      "head_hash": "6ac0c0008e18c2bb79d131c82b8a7738a45204796cc416e7a417466168730a1e",
+      "head_seq": 154,
+      "event_count": 154,
       "slug": "proofroom-growth"
     },
     {
       "subject": "deb5126a3313af51b9c595343a781df9e91f70cadfcfc8996ad0fb958e640a1d",
-      "head_hash": "cf3d35261cf8ee457159228871000954b7438653f0c96e26a1df9aa09f0bb63f",
-      "head_seq": 19500,
-      "event_count": 19500,
+      "head_hash": "a62006d70df5e943ba0c789a94425fba18094224422a333d5c299052865dbce4",
+      "head_seq": 19549,
+      "event_count": 19549,
       "slug": "proofroom-ops"
     },
     {
       "subject": "e9f3d9a4449195d49f8b3f8093e39582349401fc6bf174f5b66c41d7eb6ad236",
-      "head_hash": "c409fc14642133c839e0b7935f8e93bc6cfdbc0e3f240f6d92efa84fe4ee81ca",
-      "head_seq": 346,
-      "event_count": 346,
+      "head_hash": "e6e17f22a30837da0cd0c439e2a6f495b1ff6b8a41e9fff3a29594a427dccfdb",
+      "head_seq": 347,
+      "event_count": 347,
       "slug": "proofroom-finance"
     },
     {
